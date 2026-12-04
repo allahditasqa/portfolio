@@ -102,7 +102,6 @@ Open to QA Automation / SDET / Quality Lead roles and collaborations.
 | **[Selenium_with_Python](https://github.com/allahditasqa/Selenium_with_Python)** | Selenium 4 · Python · Pytest | **152 test cases** across 9 modules (Page Object Model), parallel runs with `pytest -n 4`, module-wise reports, CI |
 | **[Selenium_with_DotNet](https://github.com/allahditasqa/-Selenium_with_DotNet)** | Selenium · C# · .NET | 58 documented cases (60 tests) across 10 modules, docs-to-code traceability test, module-wise reports, CI |
 | **[Selenium](https://github.com/allahditasqa/Selenium)** | Selenium 4 · Java 17 · TestNG | Page Object Model web tests against saucedemo.com, 10 documented cases |
-| **[itzflow_portal](https://github.com/allahditasqa/itzflow_portal)** | Playwright · TypeScript | A complete QA process around one web app: test plan, test cases, automation, reports, defect log and sign-off report |
 
 ### API testing
 
