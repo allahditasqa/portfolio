@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://allahditta-portfolio.vercel.app/sitemap.xml
+Sitemap: https://allahdittasqa.vercel.app/sitemap.xml
