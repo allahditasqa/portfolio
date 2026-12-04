@@ -162,3 +162,14 @@ nav > a[aria-current="true"]:not(.btn) { color: var(--accent-dark); font-weight:
   .fab span { display: none; }
   .fab img { width: 26px; height: 26px; }
 }
+
+/* The two-column hero needs about 1000px; below that the code box gets cut. */
+@media (max-width: 999px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .stage { display: none; }
+}
+/* On short screens (phone landscape) the open menu scrolls. */
+@media (max-width: 860px) {
+  nav.open { flex-wrap: nowrap; max-height: calc(100vh - 66px); max-height: calc(100dvh - 66px); overflow-y: auto; }
+  nav > * { flex-shrink: 0; }
+}
