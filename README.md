@@ -1,5 +1,5 @@
 <h1 align="center">Allah Ditta</h1>
-<h3 align="center">QA Automation Engineer · SDET · 4+ Years in Quality Engineering</h3>
+<h3 align="center">SQA Engineer · QA Automation · SDET · 4+ Years in Quality Engineering</h3>
 
 <p align="center">
   📍 Islamabad, Pakistan &nbsp;|&nbsp; Web · Mobile · API · Performance · CI/CD
@@ -9,7 +9,7 @@
 
 ## 💫 About Me
 
-QA Automation Engineer / SDET with **4+ years** of hands-on experience across web, mobile and backend testing. I build automation frameworks from scratch, write test cases that can be traced to the code, and move quality checks into CI/CD so teams can release faster with confidence.
+SQA (Software Quality Assurance) Engineer / SDET with **4+ years** of hands-on experience across web, mobile and backend testing. I build automation frameworks from scratch, write test cases that can be traced to the code, and move quality checks into CI/CD so teams can release faster with confidence.
 
 - 🏗️ **Automation frameworks:** Page Object Model, fixtures, data builders, custom reporters
 - 📝 **Test design:** standard, traceable test cases (ID, priority, type, preconditions, steps, expected result), with automated checks that prove docs = code
@@ -52,6 +52,17 @@ Open to QA Automation / SDET / Quality Lead roles and collaborations.
 **Performance Testing**
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat&logo=apachejmeter&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
+
+**Database, Security & Accessibility**
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+![Security testing](https://img.shields.io/badge/Security_testing-8B0000?style=flat)
+![axe-core accessibility](https://img.shields.io/badge/Accessibility_(axe--core)-663399?style=flat)
+
+**Process**
+![Agile Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-0A66C2?style=flat)
+![Test strategy](https://img.shields.io/badge/Test_strategy-2E7D32?style=flat)
+![Risk-based testing](https://img.shields.io/badge/Risk--based_testing-B45309?style=flat)
 
 **Languages & Test Runners**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -100,6 +111,12 @@ Open to QA Automation / SDET / Quality Lead roles and collaborations.
 
 ## 📂 Featured Work
 
+### Test strategy and quality process
+
+| Project | Stack | What it shows |
+|---|---|---|
+| **[sqa-shopflow](https://github.com/allahditasqa/sqa-shopflow)** | Playwright · TypeScript · SQL · axe-core | Sample project with a [test strategy](https://github.com/allahditasqa/sqa-shopflow/blob/main/docs/TEST_STRATEGY.md), risk register, Agile working model and release sign-off; **26 tests** across SQL/database, API, security, accessibility and UI (2 seeded defects logged) |
+
 ### Web UI automation
 
 | Project | Stack | What it shows |
@@ -108,7 +125,7 @@ Open to QA Automation / SDET / Quality Lead roles and collaborations.
 | **[Playwright](https://github.com/allahditasqa/Playwright)** | Playwright · TypeScript | UI + API framework (saucedemo.com and JSONPlaceholder): **47 test cases**, POM, fixtures, module-wise reports, regression/traceability checks, QA process docs, CI |
 | **[Cypress](https://github.com/allahditasqa/Cypress)** | Cypress · TypeScript | The same 47 test cases (same IDs) built in Cypress to compare tools: cached login sessions, custom commands, @smoke tags, module-wise reports, CI |
 | **[Selenium_with_Python](https://github.com/allahditasqa/Selenium_with_Python)** | Selenium 4 · Python · Pytest | **152 test cases** across 9 modules (Page Object Model), parallel runs with `pytest -n 4`, module-wise reports, CI |
-| **[Selenium_with_DotNet](https://github.com/allahditasqa/-Selenium_with_DotNet)** | Selenium · C# · .NET | 58 documented cases (60 tests) across 10 modules, docs-to-code traceability test, module-wise reports, CI |
+| **[Selenium_with_DotNet](https://github.com/allahditasqa/Selenium_with_DotNet)** | Selenium · C# · .NET | 58 documented cases (60 tests) across 10 modules, docs-to-code traceability test, module-wise reports, CI |
 | **[Selenium](https://github.com/allahditasqa/Selenium)** | Selenium 4 · Java 17 · TestNG | Page Object Model web tests against saucedemo.com, 10 documented cases |
 
 ### API testing
