@@ -79,6 +79,14 @@ Open to QA Automation / SDET / Quality Lead roles and collaborations.
 
 ---
 
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=allahditasqa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![GitHub streak](https://streak-stats.demolab.com/?user=allahditasqa&theme=dark&hide_border=false)<br/>
+![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=allahditasqa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+
 ## 📈 At a Glance
 
 | Highlight | Details |
