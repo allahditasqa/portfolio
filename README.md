@@ -7,7 +7,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## 💫 About Me
 
 QA Automation Engineer / SDET with **4+ years** of hands-on experience across web, mobile and backend testing. I build automation frameworks from scratch, write test cases that can be traced to the code, and move quality checks into CI/CD so teams can release faster with confidence.
 
@@ -21,57 +21,19 @@ QA Automation Engineer / SDET with **4+ years** of hands-on experience across we
 
 ---
 
-## 📈 At a Glance
+## 📫 Let's Connect
 
-| Highlight | Details |
-|---|---|
-| **Frameworks** | 12 test automation frameworks: Playwright, Cypress, Selenium (Java, Python, .NET), Appium, REST Assured, Postman, JMeter, k6 |
-| **Documented test cases** | **500+**, each with ID, priority, type, steps and expected result |
-| **Every repo has** | Standard test case docs · master CSV · docs-to-code traceability check · README with real numbers · CI |
-| **Reports** | Module-wise HTML + CSV of real runs, named with date and time, committed in the repo: `reports/<module>/<Module> test <DD-MM-YYYY>_<HH-mm-ss>.html` |
+Open to QA Automation / SDET / Quality Lead roles and collaborations.
 
----
-
-## 📂 Featured Work
-
-### Web UI automation
-
-| Project | Stack | What it shows |
-|---|---|---|
-| **[ecom_with_playwright](https://github.com/allahditasqa/ecom_with_playwright)** | Playwright · TypeScript | E-commerce framework for automationexercise.com: **79 tests** (56 UI + 23 API) covering all 26 official test cases and 14 API endpoints, Page Object Model, custom fixtures, API-assisted data, known defects asserted with `test.fail()` |
-| **[Playwright](https://github.com/allahditasqa/Playwright)** | Playwright · TypeScript | UI + API framework (saucedemo.com and JSONPlaceholder): **47 test cases**, POM, fixtures, module-wise reports, regression/traceability checks, QA process docs, CI |
-| **[Cypress](https://github.com/allahditasqa/Cypress)** | Cypress · TypeScript | The same 47 test cases (same IDs) built in Cypress to compare tools: cached login sessions, custom commands, @smoke tags, module-wise reports, CI |
-| **[Selenium_with_Python](https://github.com/allahditasqa/Selenium_with_Python)** | Selenium 4 · Python · Pytest | **152 test cases** across 9 modules (Page Object Model), parallel runs with `pytest -n 4`, module-wise reports, CI |
-| **[Selenium_with_DotNet](https://github.com/allahditasqa/-Selenium_with_DotNet)** | Selenium · C# · .NET | 58 documented cases (60 tests) across 10 modules, docs-to-code traceability test, module-wise reports, CI |
-| **[Selenium](https://github.com/allahditasqa/Selenium)** | Selenium 4 · Java 17 · TestNG | Page Object Model web tests against saucedemo.com, 10 documented cases |
-| **[itzflow_portal](https://github.com/allahditasqa/itzflow_portal)** | Playwright · TypeScript | A complete QA process around one web app: test plan, test cases, automation, reports, defect log and sign-off report |
-
-### API testing
-
-| Project | Stack | What it shows |
-|---|---|---|
-| **[restful_booker](https://github.com/allahditasqa/restful_booker)** | Playwright · TypeScript | **54 API test cases** for all 8 endpoints of Restful-Booker (auth, filters, JSON/XML, CRUD, negative cases) and a defect log of 3 documentation-vs-API mismatches |
-| **[RestAssured](https://github.com/allahditasqa/RestAssured)** | REST Assured 5 · Java 17 · TestNG | 18 documented API cases against JSONPlaceholder (CRUD, schema validation, negative cases) |
-| **[Postman](https://github.com/allahditasqa/Postman)** | Postman · Newman | 10 documented cases, collection + environment with assertions, run from the command line, one report per module |
-
-### Performance testing
-
-| Project | Stack | What it shows |
-|---|---|---|
-| **[JMeter](https://github.com/allahditasqa/JMeter)** | Apache JMeter 5.6 | Load/stress test plan (`.jmx`), 8 documented cases with assertions and an HTML dashboard report |
-| **[k6](https://github.com/allahditasqa/k6)** | k6 · JavaScript | Smoke, load, stress, spike and soak scenarios with pass/fail thresholds (13 documented scenarios; short, polite profiles against a public demo API) |
-
-### Mobile and DevOps
-
-| Project | Stack | What it shows |
-|---|---|---|
-| **[Appium](https://github.com/allahditasqa/Appium)** | Appium · Java · TestNG · Maven | Mobile framework for Android and iOS: screen objects, retry listener, 5 documented cases, docs-traceability test, module-wise reports from real runs on a **Google Pixel 5 (Android 14)**, 5/5 passed in each of 3 runs |
-| **[Jenkins](https://github.com/allahditasqa/Jenkins)** | Jenkins · Docker | Declarative Jenkinsfile that runs the Playwright and Cypress suites in Docker agents |
-| **[Docker](https://github.com/allahditasqa/Docker)** | Docker · Compose | Playwright, Cypress and Newman suites running in disposable containers |
+<p align="left">
+  <a href="mailto:allahdittasqa@gmail.com"><img src="https://img.shields.io/badge/Email-allahdittasqa%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/allahdittasqa"><img src="https://img.shields.io/badge/LinkedIn-allahdittasqa-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/allahditasqa"><img src="https://img.shields.io/badge/GitHub-allahditasqa-181717?style=flat&logo=github"></a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 💻 Tech Stack
 
 **Web Automation**
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
@@ -117,12 +79,50 @@ QA Automation Engineer / SDET with **4+ years** of hands-on experience across we
 
 ---
 
-## 📫 Let's Connect
+## 📈 At a Glance
 
-Open to QA Automation / SDET / Quality Lead roles and collaborations.
+| Highlight | Details |
+|---|---|
+| **Frameworks** | 12 test automation frameworks: Playwright, Cypress, Selenium (Java, Python, .NET), Appium, REST Assured, Postman, JMeter, k6 |
+| **Documented test cases** | **450+ unique**, each with ID, priority, type, steps and expected result |
+| **Every test framework repo has** | Standard test case docs · master CSV · docs-to-code traceability check · README with real numbers · CI |
+| **Reports** | Module-wise HTML + CSV of real runs, named with date and time, committed in the repo: `reports/<module>/<Module> test <DD-MM-YYYY>_<HH-mm-ss>.html` |
 
-<p align="left">
-  <a href="mailto:allahdittasqa@gmail.com"><img src="https://img.shields.io/badge/Email-allahdittasqa%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/allahdittasqa"><img src="https://img.shields.io/badge/LinkedIn-allahdittasqa-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/allahditasqa"><img src="https://img.shields.io/badge/GitHub-allahditasqa-181717?style=flat&logo=github"></a>
-</p>
+---
+
+## 📂 Featured Work
+
+### Web UI automation
+
+| Project | Stack | What it shows |
+|---|---|---|
+| **[ecom_with_playwright](https://github.com/allahditasqa/ecom_with_playwright)** | Playwright · TypeScript | E-commerce framework for automationexercise.com: **79 tests** (56 UI + 23 API) covering all 26 official test cases and 14 API endpoints, Page Object Model, custom fixtures, API-assisted data, known defects asserted with `test.fail()` |
+| **[Playwright](https://github.com/allahditasqa/Playwright)** | Playwright · TypeScript | UI + API framework (saucedemo.com and JSONPlaceholder): **47 test cases**, POM, fixtures, module-wise reports, regression/traceability checks, QA process docs, CI |
+| **[Cypress](https://github.com/allahditasqa/Cypress)** | Cypress · TypeScript | The same 47 test cases (same IDs) built in Cypress to compare tools: cached login sessions, custom commands, @smoke tags, module-wise reports, CI |
+| **[Selenium_with_Python](https://github.com/allahditasqa/Selenium_with_Python)** | Selenium 4 · Python · Pytest | **152 test cases** across 9 modules (Page Object Model), parallel runs with `pytest -n 4`, module-wise reports, CI |
+| **[Selenium_with_DotNet](https://github.com/allahditasqa/-Selenium_with_DotNet)** | Selenium · C# · .NET | 58 documented cases (60 tests) across 10 modules, docs-to-code traceability test, module-wise reports, CI |
+| **[Selenium](https://github.com/allahditasqa/Selenium)** | Selenium 4 · Java 17 · TestNG | Page Object Model web tests against saucedemo.com, 10 documented cases |
+| **[itzflow_portal](https://github.com/allahditasqa/itzflow_portal)** | Playwright · TypeScript | A complete QA process around one web app: test plan, test cases, automation, reports, defect log and sign-off report |
+
+### API testing
+
+| Project | Stack | What it shows |
+|---|---|---|
+| **[restful_booker](https://github.com/allahditasqa/restful_booker)** | Playwright · TypeScript | **54 API test cases** for all 8 endpoints of Restful-Booker (auth, filters, JSON/XML, CRUD, negative cases) and a defect log of 3 documentation-vs-API mismatches |
+| **[RestAssured](https://github.com/allahditasqa/RestAssured)** | REST Assured 5 · Java 17 · TestNG | 18 documented API cases against JSONPlaceholder (CRUD, schema validation, negative cases) |
+| **[Postman](https://github.com/allahditasqa/Postman)** | Postman · Newman | 10 documented cases, collection + environment with assertions, run from the command line, one report per module |
+
+### Performance testing
+
+| Project | Stack | What it shows |
+|---|---|---|
+| **[JMeter](https://github.com/allahditasqa/JMeter)** | Apache JMeter 5.6 | Load/stress test plan (`.jmx`), 8 documented cases with assertions and an HTML dashboard report |
+| **[k6](https://github.com/allahditasqa/k6)** | k6 · JavaScript | Smoke, load, stress, spike and soak scenarios with pass/fail thresholds (13 documented scenarios; short, polite profiles against a public demo API) |
+
+### Mobile and DevOps
+
+| Project | Stack | What it shows |
+|---|---|---|
+| **[Appium](https://github.com/allahditasqa/Appium)** | Appium · Java · TestNG · Maven | Mobile framework for Android and iOS: screen objects, retry listener, 5 documented cases, docs-traceability test, module-wise reports from real runs on a **Google Pixel 5 (Android 14)**, 5/5 passed in each of 3 runs |
+| **[Jenkins](https://github.com/allahditasqa/Jenkins)** | Jenkins · Docker | Declarative Jenkinsfile that runs the Playwright and Cypress suites in Docker agents |
+| **[Docker](https://github.com/allahditasqa/Docker)** | Docker · Compose | Playwright, Cypress and Newman suites running in disposable containers |
