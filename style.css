@@ -246,3 +246,15 @@ footer { padding: 22px 0 32px; }
   .case-hero + section { padding-top: 28px; }
   footer { padding-bottom: 84px; } /* room for the WhatsApp button */
 }
+
+/* Even tighter: 44px per side, and no double padding between two white sections. */
+section { padding: 44px 0; }
+section:not(.tint):not(.hero):not(.case-hero) + section:not(.tint) { padding-top: 0; }
+.hero { padding: 48px 0 52px; }
+.stats { margin: 24px 0; }
+.stack { margin-top: auto; padding-top: 12px; }
+.case-hero + section { padding-top: 36px; }
+@media (max-width: 860px) {
+  section { padding: 34px 0; }
+  .hero { padding: 28px 0 34px; }
+}
