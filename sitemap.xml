@@ -1,4 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://allahdittasqa.vercel.app/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/sqa-test-strategy</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/ecommerce-playwright-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/playwright-ui-api-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/cypress-e2e-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/selenium-python-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/selenium-dotnet-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/selenium-java-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/restful-booker-api-tests</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/rest-assured-api-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/postman-newman-collection</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/jmeter-load-testing</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/k6-performance-testing</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/appium-mobile-framework</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/jenkins-ci-pipeline</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://allahdittasqa.vercel.app/projects/docker-test-suites</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

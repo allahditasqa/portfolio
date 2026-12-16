@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>k6 Performance Testing: Smoke, Load, Stress, Spike &amp; Soak | Allah Ditta</title>
+<meta name="description" content="k6 performance test suite in JavaScript with smoke, load, stress, spike and soak profiles and pass/fail thresholds on error rate, p95/p99 latency and checks.">
+<meta name="author" content="Allah Ditta">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://allahdittasqa.vercel.app/projects/k6-performance-testing">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Allah Ditta">
+<meta property="og:url" content="https://allahdittasqa.vercel.app/projects/k6-performance-testing">
+<meta property="og:title" content="k6 Performance Testing: Smoke, Load, Stress, Spike &amp; Soak | Allah Ditta">
+<meta property="og:description" content="k6 performance test suite in JavaScript with smoke, load, stress, spike and soak profiles and pass/fail thresholds on error rate, p95/p99 latency and checks.">
+<meta property="og:image" content="https://allahdittasqa.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allah Ditta, QA Automation Engineer and SDET">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="k6 Performance Testing: Smoke, Load, Stress, Spike &amp; Soak | Allah Ditta">
+<meta name="twitter:description" content="k6 performance test suite in JavaScript with smoke, load, stress, spike and soak profiles and pass/fail thresholds on error rate, p95/p99 latency and checks.">
+<meta name="twitter:image" content="https://allahdittasqa.vercel.app/og-image.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://allahdittasqa.vercel.app/projects/k6-performance-testing#webpage","url":"https://allahdittasqa.vercel.app/projects/k6-performance-testing","name":"k6 Performance Testing: Smoke, Load, Stress, Spike & Soak | Allah Ditta","description":"k6 performance test suite in JavaScript with smoke, load, stress, spike and soak profiles and pass/fail thresholds on error rate, p95/p99 latency and checks.","inLanguage":"en","isPartOf":{"@id":"https://allahdittasqa.vercel.app/#website"},"author":{"@id":"https://allahdittasqa.vercel.app/#person"},"dateModified":"2026-12-16T00:00:00+05:00","breadcrumb":{"@id":"https://allahdittasqa.vercel.app/projects/k6-performance-testing#breadcrumb"},"mainEntity":{"@id":"https://allahdittasqa.vercel.app/projects/k6-performance-testing#code"}},{"@type":"BreadcrumbList","@id":"https://allahdittasqa.vercel.app/projects/k6-performance-testing#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://allahdittasqa.vercel.app/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"https://allahdittasqa.vercel.app/#portfolio"},{"@type":"ListItem","position":3,"name":"k6 performance testing suite","item":"https://allahdittasqa.vercel.app/projects/k6-performance-testing"}]},{"@type":"SoftwareSourceCode","@id":"https://allahdittasqa.vercel.app/projects/k6-performance-testing#code","name":"k6 performance testing suite","description":"k6 performance tests in JavaScript with smoke, load, stress, spike and soak profiles, each with pass/fail thresholds, against the public QuickPizza demo API.","codeRepository":"https://github.com/allahditasqa/k6","programmingLanguage":["k6","JavaScript","Docker"],"url":"https://allahdittasqa.vercel.app/projects/k6-performance-testing","author":{"@type":"Person","@id":"https://allahdittasqa.vercel.app/#person","name":"Allah Ditta","url":"https://allahdittasqa.vercel.app/"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="case-page">
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Allah Ditta<span>.</span></a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#portfolio" aria-current="true">Portfolio</a>
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="btn primary small" href="/#contact">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+  <section class="case-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">k6 performance testing suite</span></nav>
+      <p class="eyebrow">Performance testing · Case study</p>
+      <div class="case-title">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/k6/k6-original.svg" alt="" width="64" height="64">
+        <h1>k6 performance testing suite</h1>
+      </div>
+      <p class="lead">k6 performance tests in JavaScript with smoke, load, stress, spike and soak profiles, each with pass/fail thresholds, against the public QuickPizza demo API.</p>
+      <ul class="stack-list" aria-label="Tech stack"><li>k6</li><li>JavaScript</li><li>Docker</li></ul>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/allahditasqa/k6">View code on GitHub →</a>
+        <a class="btn" href="/#contact">Hire me for a similar project</a>
+      </div>
+      <dl class="stats case-stats">
+        <div><dd>13</dd><dt>Threshold cases</dt></div>
+        <div><dd>5</dd><dt>Profiles</dt></div>
+        <div><dd>error rate, p95/p99, checks</dd><dt>Fails CI on</dt></div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap case-body">
+      <article>
+        <h2>The challenge</h2>
+        <p>A performance test is only useful in CI if it can fail. Every script here has thresholds, so a slow or failing API breaks the build instead of producing a chart nobody reads.</p>
+
+        <h2>What it covers</h2>
+        <ul class="checks">
+          <li>Smoke: 1 virtual user for 30 seconds</li>
+          <li>Load: ramp to 10 users, hold 3 minutes</li>
+          <li>Stress: 10 to 60 users in steps</li>
+          <li>Spike: 5 to 50 users in 10 seconds, then recovery</li>
+          <li>Soak: 10 users for 30 minutes</li>
+        </ul>
+
+        <h2>How it is built</h2>
+        <ul class="checks">
+          <li>Thresholds on <code>http_req_failed</code>, <code>http_req_duration</code> p95/p99 and <code>checks</code>; k6 exits non-zero on a breach.</li>
+          <li>Every threshold is a documented test case with its ID next to it.</li>
+          <li>Load shape is set through environment variables, so short runs are easy.</li>
+          <li>Runs locally or with the <code>grafana/k6</code> Docker image, no install needed.</li>
+        </ul>
+
+        <h2>Results</h2>
+        <p>Smoke, load and spike (reduced) were run with k6 v2.4.0: all checks passed and no threshold was crossed. Stress and full soak were not run against the shared demo API on purpose.</p>
+
+        <h2>Run it yourself</h2>
+        <pre class="code"><code>git clone https://github.com/allahditasqa/k6.git
+k6 run scripts/smoke.js
+k6 run -e VUS=5 -e HOLD=30s scripts/load.js</code></pre>
+        <p>Full set-up steps, test case documents and reports are in the <a href="https://github.com/allahditasqa/k6">k6 repository on GitHub</a>.</p>
+      </article>
+      <aside class="card">
+        <h2>Project facts</h2>
+        <dl class="profile">
+          <div><dt>Type</dt><dd>Performance testing</dd></div>
+          <div><dt>Stack</dt><dd>k6, JavaScript, Docker</dd></div>
+          <div><dt>Size</dt><dd>13 scenarios</dd></div>
+          <div><dt>Source</dt><dd><a href="https://github.com/allahditasqa/k6">github.com/allahditasqa/k6</a></dd></div>
+          <div><dt>Author</dt><dd><a href="/">Allah Ditta</a>, QA Automation Engineer / SDET</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2>More QA automation projects</h2>
+      <ul class="projects related">
+        <li><a href="/projects/jmeter-load-testing">
+          <div class="cover"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/apache/apache-original.svg" alt="" width="46" height="46" loading="lazy"><span>8 cases</span></div>
+          <div class="body"><h3>JMeter load test plan</h3><p>Apache JMeter 5.6 load and stress test plan with response-code, duration and JSON Path assertions, property-driven profiles and an HTML dashboard report.</p><span class="more">Read case study →</span></div>
+        </a></li>
+        <li><a href="/projects/sqa-test-strategy">
+          <div class="cover"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/sqlite/sqlite-original.svg" alt="" width="46" height="46" loading="lazy"><span>26 tests</span></div>
+          <div class="body"><h3>SQA test strategy and suite</h3><p>Risk-based SQA sample project: test strategy, risk register, Agile model, SQL, API, security and accessibility tests with Playwright, plus a release sign-off.</p><span class="more">Read case study →</span></div>
+        </a></li>
+        <li><a href="/projects/ecommerce-playwright-framework">
+          <div class="cover"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/playwright/playwright-original.svg" alt="" width="46" height="46" loading="lazy"><span>79 tests</span></div>
+          <div class="body"><h3>E-commerce Playwright framework</h3><p>Playwright + TypeScript framework for automationexercise.com: all 26 official test cases, 14 API endpoints, 79 tests, Page Object Model, fixtures and CI.</p><span class="more">Read case study →</span></div>
+        </a></li>
+      </ul>
+      <p><a class="btn" href="/#portfolio">← All projects</a></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Need tests like these for your product?</h2>
+        <p>Open to QA Automation, SDET and Quality Lead roles, and freelance test automation work.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:allahdittasqa@gmail.com">allahdittasqa@gmail.com</a>
+          <a class="btn" href="https://wa.me/923130611053">WhatsApp</a>
+          <a class="btn" href="https://www.linkedin.com/in/allahdittasqa">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer"><a href="/">Home</a> · <a href="/#portfolio">Portfolio</a> · <a href="/#services">Services</a> · <a href="https://github.com/allahditasqa" rel="me">GitHub</a> · <a href="https://www.linkedin.com/in/allahdittasqa" rel="me">LinkedIn</a></nav>
+  <p>© 2026 Allah Ditta · SQA Engineer &amp; SDET · Islamabad, Pakistan</p>
+</div></footer>
+<a class="fab" href="https://wa.me/923130611053" aria-label="Chat on WhatsApp"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="" width="22" height="22"><span>WhatsApp</span></a>
+<script src="/projects.js"></script>
+</body>
+</html>

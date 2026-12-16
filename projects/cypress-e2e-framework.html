@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Cypress E2E Test Automation Framework (TypeScript) | Allah Ditta</title>
+<meta name="description" content="Cypress + TypeScript E2E framework: Page Object Model, cy.session login, custom commands, @smoke tags, API tests and reports. Same 47 cases as Playwright.">
+<meta name="author" content="Allah Ditta">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://allahdittasqa.vercel.app/projects/cypress-e2e-framework">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Allah Ditta">
+<meta property="og:url" content="https://allahdittasqa.vercel.app/projects/cypress-e2e-framework">
+<meta property="og:title" content="Cypress E2E Test Automation Framework (TypeScript) | Allah Ditta">
+<meta property="og:description" content="Cypress + TypeScript E2E framework: Page Object Model, cy.session login, custom commands, @smoke tags, API tests and reports. Same 47 cases as Playwright.">
+<meta property="og:image" content="https://allahdittasqa.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allah Ditta, QA Automation Engineer and SDET">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cypress E2E Test Automation Framework (TypeScript) | Allah Ditta">
+<meta name="twitter:description" content="Cypress + TypeScript E2E framework: Page Object Model, cy.session login, custom commands, @smoke tags, API tests and reports. Same 47 cases as Playwright.">
+<meta name="twitter:image" content="https://allahdittasqa.vercel.app/og-image.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework#webpage","url":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework","name":"Cypress E2E Test Automation Framework (TypeScript) | Allah Ditta","description":"Cypress + TypeScript E2E framework: Page Object Model, cy.session login, custom commands, @smoke tags, API tests and reports. Same 47 cases as Playwright.","inLanguage":"en","isPartOf":{"@id":"https://allahdittasqa.vercel.app/#website"},"author":{"@id":"https://allahdittasqa.vercel.app/#person"},"dateModified":"2026-12-16T00:00:00+05:00","breadcrumb":{"@id":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework#breadcrumb"},"mainEntity":{"@id":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework#code"}},{"@type":"BreadcrumbList","@id":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://allahdittasqa.vercel.app/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"https://allahdittasqa.vercel.app/#portfolio"},{"@type":"ListItem","position":3,"name":"Cypress E2E framework","item":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework"}]},{"@type":"SoftwareSourceCode","@id":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework#code","name":"Cypress E2E framework","description":"An end-to-end framework built with Cypress and TypeScript. It runs the same 47 test cases (same IDs and titles) as my Playwright framework, so the two tools can be compared on identical work.","codeRepository":"https://github.com/allahditasqa/Cypress","programmingLanguage":["Cypress 16","TypeScript","mochawesome","GitHub Actions"],"url":"https://allahdittasqa.vercel.app/projects/cypress-e2e-framework","author":{"@type":"Person","@id":"https://allahdittasqa.vercel.app/#person","name":"Allah Ditta","url":"https://allahdittasqa.vercel.app/"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="case-page">
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Allah Ditta<span>.</span></a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#portfolio" aria-current="true">Portfolio</a>
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="btn primary small" href="/#contact">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+  <section class="case-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">Cypress E2E framework</span></nav>
+      <p class="eyebrow">Web UI automation · Case study</p>
+      <div class="case-title">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/cypressio/cypressio-original.svg" alt="" width="64" height="64">
+        <h1>Cypress E2E framework</h1>
+      </div>
+      <p class="lead">An end-to-end framework built with Cypress and TypeScript. It runs the same 47 test cases (same IDs and titles) as my Playwright framework, so the two tools can be compared on identical work.</p>
+      <ul class="stack-list" aria-label="Tech stack"><li>Cypress 16</li><li>TypeScript</li><li>mochawesome</li><li>GitHub Actions</li></ul>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/allahditasqa/Cypress">View code on GitHub →</a>
+        <a class="btn" href="/#contact">Hire me for a similar project</a>
+      </div>
+      <dl class="stats case-stats">
+        <div><dd>47</dd><dt>Test cases</dt></div>
+        <div><dd>20</dd><dt>Tagged @smoke</dt></div>
+        <div><dd>under 1 minute</dd><dt>Full suite</dt></div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap case-body">
+      <article>
+        <h2>The challenge</h2>
+        <p>Teams often ask "Cypress or Playwright?". Building the same suite in both tools gives a fair, hands-on comparison instead of an opinion.</p>
+
+        <h2>What it covers</h2>
+        <ul class="checks">
+          <li>Login: 15 cases with valid, invalid and validation scenarios</li>
+          <li>Cart: add, remove, continue shopping, start checkout</li>
+          <li>Checkout end to end with required fields and totals</li>
+          <li>REST API through <code>cy.request</code>: create, update, delete, filtering, unknown id</li>
+        </ul>
+
+        <h2>How it is built</h2>
+        <ul class="checks">
+          <li><code>cy.session</code> caches one real login; every other spec starts inside the app.</li>
+          <li>Chainable page objects keep specs free of selectors and readable as sentences.</li>
+          <li>No fixed <code>cy.wait(ms)</code>: Cypress retries assertions until they pass.</li>
+          <li><code>@cypress/grep</code> tags power a fast smoke run of the High priority cases.</li>
+          <li>mochawesome results are merged into one self-contained HTML report per run.</li>
+        </ul>
+
+        <h2>Results</h2>
+        <p>47 automated cases, 20 tagged @smoke, the whole suite running in under a minute.</p>
+
+        <h2>Run it yourself</h2>
+        <pre class="code"><code>git clone https://github.com/allahditasqa/Cypress.git
+npm ci
+npm test
+npm run test:smoke</code></pre>
+        <p>Full set-up steps, test case documents and reports are in the <a href="https://github.com/allahditasqa/Cypress">Cypress repository on GitHub</a>.</p>
+      </article>
+      <aside class="card">
+        <h2>Project facts</h2>
+        <dl class="profile">
+          <div><dt>Type</dt><dd>Web UI automation</dd></div>
+          <div><dt>Stack</dt><dd>Cypress 16, TypeScript, mochawesome, GitHub Actions</dd></div>
+          <div><dt>Size</dt><dd>47 cases</dd></div>
+          <div><dt>Source</dt><dd><a href="https://github.com/allahditasqa/Cypress">github.com/allahditasqa/Cypress</a></dd></div>
+          <div><dt>Author</dt><dd><a href="/">Allah Ditta</a>, QA Automation Engineer / SDET</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2>More QA automation projects</h2>
+      <ul class="projects related">
+        <li><a href="/projects/ecommerce-playwright-framework">
+          <div class="cover"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/playwright/playwright-original.svg" alt="" width="46" height="46" loading="lazy"><span>79 tests</span></div>
+          <div class="body"><h3>E-commerce Playwright framework</h3><p>Playwright + TypeScript framework for automationexercise.com: all 26 official test cases, 14 API endpoints, 79 tests, Page Object Model, fixtures and CI.</p><span class="more">Read case study →</span></div>
+        </a></li>
+        <li><a href="/projects/playwright-ui-api-framework">
+          <div class="cover"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/playwright/playwright-original.svg" alt="" width="46" height="46" loading="lazy"><span>47 cases</span></div>
+          <div class="body"><h3>Playwright UI and API framework</h3><p>Playwright + TypeScript UI and API framework with Page Object Model, fixtures, module-wise HTML reports, regression management and a traceability check.</p><span class="more">Read case study →</span></div>
+        </a></li>
+        <li><a href="/projects/selenium-python-framework">
+          <div class="cover"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/python/python-original.svg" alt="" width="46" height="46" loading="lazy"><span>152 cases</span></div>
+          <div class="body"><h3>Selenium Python framework</h3><p>Selenium 4, Python and Pytest framework with Page Object Model, parallel runs, module-wise HTML reports and 152 tests covering every section of a practice site.</p><span class="more">Read case study →</span></div>
+        </a></li>
+      </ul>
+      <p><a class="btn" href="/#portfolio">← All projects</a></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Need tests like these for your product?</h2>
+        <p>Open to QA Automation, SDET and Quality Lead roles, and freelance test automation work.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:allahdittasqa@gmail.com">allahdittasqa@gmail.com</a>
+          <a class="btn" href="https://wa.me/923130611053">WhatsApp</a>
+          <a class="btn" href="https://www.linkedin.com/in/allahdittasqa">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer"><a href="/">Home</a> · <a href="/#portfolio">Portfolio</a> · <a href="/#services">Services</a> · <a href="https://github.com/allahditasqa" rel="me">GitHub</a> · <a href="https://www.linkedin.com/in/allahdittasqa" rel="me">LinkedIn</a></nav>
+  <p>© 2026 Allah Ditta · SQA Engineer &amp; SDET · Islamabad, Pakistan</p>
+</div></footer>
+<a class="fab" href="https://wa.me/923130611053" aria-label="Chat on WhatsApp"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="" width="22" height="22"><span>WhatsApp</span></a>
+<script src="/projects.js"></script>
+</body>
+</html>
