@@ -222,3 +222,27 @@ pre.code code { background: none; padding: 0; color: inherit; }
 @media (max-width: 480px) {
   .case-title img { width: 44px; height: 44px; }
 }
+
+/* Tighter vertical rhythm: less empty space between sections. */
+section { padding: 56px 0; }
+.hero { padding: 56px 0 64px; }
+.stats { margin: 28px 0; }
+.actions { margin-top: 24px; }
+.filters { margin: 20px 0; }
+.tools { margin: 24px 0; }
+.services { margin-top: 24px; }
+.jobs { margin: 24px 0 16px; }
+.cta { padding: 44px 24px; }
+footer { padding: 22px 0 32px; }
+.case-hero { padding: 36px 0 8px; }
+.case-stats { margin: 24px 0 0; }
+.case-hero + section { padding-top: 40px; }
+.case-body h2 { margin-top: 28px; }
+.related { margin: 20px 0; }
+@media (max-width: 860px) {
+  section { padding: 40px 0; }
+  .hero { padding: 32px 0 40px; }
+  .case-hero { padding: 24px 0 4px; }
+  .case-hero + section { padding-top: 28px; }
+  footer { padding-bottom: 84px; } /* room for the WhatsApp button */
+}
