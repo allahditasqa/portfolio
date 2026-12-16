@@ -90,7 +90,7 @@ function page(p) {
       <a href="/#portfolio" aria-current="true">Portfolio</a>
       <a href="/#services">Services</a>
       <a href="/#contact">Contact</a>
-      <a class="btn primary small" href="/#contact">Hire me</a>
+      <a class="btn primary small" href="mailto:allahdittasqa@gmail.com">Hire me</a>
     </nav>
   </div>
 </header>
