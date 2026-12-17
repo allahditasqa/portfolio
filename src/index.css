@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-flame: #ff6b00;
+  --color-flame-dark: #cc5600;
+  --color-gold: #ffd54a;
+  --color-ink: #111111;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { font-family: var(--font-sans); color: #18181b; background: #fff; -webkit-font-smoothing: antialiased; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: #ff6b00; }
+::-webkit-scrollbar-thumb:hover { background: #cc5600; }
+
+:focus-visible { outline: 3px solid #ff6b00; outline-offset: 3px; }
+
+dialog { margin: auto; max-height: 90dvh; }
+dialog:modal { overscroll-behavior: contain; }
+dialog::backdrop { background: rgb(0 0 0 / .65); backdrop-filter: blur(4px); overflow: hidden; overscroll-behavior: contain; }
+dialog.drawer { margin: 0 0 0 auto; height: 100dvh; max-height: 100dvh; width: min(28rem, 100vw); }
+
+.accordion details::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; }
+.accordion details:not([open])::details-content { block-size: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .accordion details::details-content { transition: block-size .3s ease-in-out, content-visibility .3s allow-discrete; }
+}
+.accordion summary { list-style: none; }
+.accordion summary::-webkit-details-marker { display: none; }
+.accordion details[open] summary .chev { rotate: 180deg; }
+
+@keyframes drawer-in { from { translate: 100% 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  dialog.drawer[open] { animation: drawer-in .25s ease-out; }
+  dialog[open]:not(.drawer) { animation: pop-in .2s ease-out; }
+}
+@keyframes pop-in { from { opacity: 0; scale: .96; } }
